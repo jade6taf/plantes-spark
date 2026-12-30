@@ -1,19 +1,19 @@
-[0m[[0m[31merror[0m] [0m[0m/Users/jadetafili/Documents/03_MastereIABD/01_PremiereAnnée/01_Semestre1/02_Scala/Projets/plantes-spark/common/src/main/scala/com/plantes/contracts/LabelRuleSpec.scala:3:12: object scalatest is not a member of package org[0m
+[0m[[0m[31merror[0m] [0m[0m/Users/jadetafili/Documents/03_MastereIABD/01_PremiereAnnée/01_Semestre1/02_Scala/Projets/plantes-spark/common/src/main/scala/com/plantes/contracts/CodecsSpec.scala:5:12: object scalatest is not a member of package org[0m
 [0m[[0m[31merror[0m] [0m[0mimport org.scalatest.funsuite.AnyFunSuite[0m
 [0m[[0m[31merror[0m] [0m[0m           ^[0m
-[0m[[0m[31merror[0m] [0m[0m/Users/jadetafili/Documents/03_MastereIABD/01_PremiereAnnée/01_Semestre1/02_Scala/Projets/plantes-spark/common/src/main/scala/com/plantes/contracts/LabelRuleSpec.scala:5:29: not found: type AnyFunSuite[0m
-[0m[[0m[31merror[0m] [0m[0mclass LabelRuleSpec extends AnyFunSuite {[0m
-[0m[[0m[31merror[0m] [0m[0m                            ^[0m
-[0m[[0m[31merror[0m] [0m[0m/Users/jadetafili/Documents/03_MastereIABD/01_PremiereAnnée/01_Semestre1/02_Scala/Projets/plantes-spark/common/src/main/scala/com/plantes/contracts/LabelRuleSpec.scala:7:3: not found: value test[0m
-[0m[[0m[31merror[0m] [0m[0m  test("Tomato___healthy est saine") {[0m
+[0m[[0m[31merror[0m] [0m[0m/Users/jadetafili/Documents/03_MastereIABD/01_PremiereAnnée/01_Semestre1/02_Scala/Projets/plantes-spark/common/src/main/scala/com/plantes/contracts/CodecsSpec.scala:8:26: not found: type AnyFunSuite[0m
+[0m[[0m[31merror[0m] [0m[0mclass CodecsSpec extends AnyFunSuite {[0m
+[0m[[0m[31merror[0m] [0m[0m                         ^[0m
+[0m[[0m[31merror[0m] [0m[0m/Users/jadetafili/Documents/03_MastereIABD/01_PremiereAnnée/01_Semestre1/02_Scala/Projets/plantes-spark/common/src/main/scala/com/plantes/contracts/CodecsSpec.scala:12:3: not found: value test[0m
+[0m[[0m[31merror[0m] [0m[0m  test("ParsedImage fait l'aller-retour JSON") {[0m
 [0m[[0m[31merror[0m] [0m[0m  ^[0m
-[0m[[0m[31merror[0m] [0m[0m/Users/jadetafili/Documents/03_MastereIABD/01_PremiereAnnée/01_Semestre1/02_Scala/Projets/plantes-spark/common/src/main/scala/com/plantes/contracts/LabelRuleSpec.scala:11:3: not found: value test[0m
-[0m[[0m[31merror[0m] [0m[0m  test("Pepper,_bell___Bacterial_spot est malade") {[0m
+[0m[[0m[31merror[0m] [0m[0m/Users/jadetafili/Documents/03_MastereIABD/01_PremiereAnnée/01_Semestre1/02_Scala/Projets/plantes-spark/common/src/main/scala/com/plantes/contracts/CodecsSpec.scala:17:3: not found: value test[0m
+[0m[[0m[31merror[0m] [0m[0m  test("ScoredImage fait l'aller-retour JSON") {[0m
 [0m[[0m[31merror[0m] [0m[0m  ^[0m
-[0m[[0m[31merror[0m] [0m[0m/Users/jadetafili/Documents/03_MastereIABD/01_PremiereAnnée/01_Semestre1/02_Scala/Projets/plantes-spark/common/src/main/scala/com/plantes/contracts/LabelRuleSpec.scala:15:3: not found: value test[0m
-[0m[[0m[31merror[0m] [0m[0m  test("Corn_(maize)___Common_rust_ est malade") {[0m
+[0m[[0m[31merror[0m] [0m[0m/Users/jadetafili/Documents/03_MastereIABD/01_PremiereAnnée/01_Semestre1/02_Scala/Projets/plantes-spark/common/src/main/scala/com/plantes/contracts/CodecsSpec.scala:22:3: not found: value test[0m
+[0m[[0m[31merror[0m] [0m[0m  test("FeatureSpec contient 16 noms") {[0m
 [0m[[0m[31merror[0m] [0m[0m  ^[0m
-[0m[[0m[31merror[0m] [0m[0m/Users/jadetafili/Documents/03_MastereIABD/01_PremiereAnnée/01_Semestre1/02_Scala/Projets/plantes-spark/common/src/main/scala/com/plantes/contracts/LabelRuleSpec.scala:19:3: not found: value test[0m
-[0m[[0m[31merror[0m] [0m[0m  test("un nom vide renvoie une erreur") {[0m
+[0m[[0m[31merror[0m] [0m[0m/Users/jadetafili/Documents/03_MastereIABD/01_PremiereAnnée/01_Semestre1/02_Scala/Projets/plantes-spark/common/src/main/scala/com/plantes/contracts/CodecsSpec.scala:26:3: not found: value test[0m
+[0m[[0m[31merror[0m] [0m[0m  test("un JSON invalide renvoie une erreur") {[0m
 [0m[[0m[31merror[0m] [0m[0m  ^[0m
 [0m[[0m[31merror[0m] [0m[0m6 errors found[0m
