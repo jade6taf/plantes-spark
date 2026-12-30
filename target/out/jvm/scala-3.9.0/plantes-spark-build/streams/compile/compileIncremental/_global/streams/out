@@ -1,0 +1,5 @@
+[0m[[0m[0mdebug[0m] [0m[0m[plantes-spark-build] [zinc] IncrementalCompile -----------[0m
+[0m[[0m[0mdebug[0m] [0m[0m[plantes-spark-build] IncrementalCompile.incrementalCompile[0m
+[0m[[0m[0mdebug[0m] [0m[0m[plantes-spark-build] [inv] Initial changes[0m
+[0m[[0m[0mdebug[0m] [0m[0m[inv]   full compilation[0m
+[0m[[0m[0mdebug[0m] [0m[0mwrote ${OUT}/jvm/scala-3.9.0/plantes-spark-build/classes[0m

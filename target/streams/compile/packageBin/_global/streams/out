@@ -1,0 +1,9 @@
+[0m[[0m[0mdebug[0m] [0m[0mPackaging /Users/jadetafili/Documents/03_MastereIABD/01_PremiereAnnée/01_Semestre1/02_Scala/Projets/plantes-spark/target/scala-2.12/plantes-spark_2.12-0.1.0-SNAPSHOT.jar ...[0m
+[0m[[0m[0mdebug[0m] [0m[0mInput file mappings:[0m
+[0m[[0m[0mdebug[0m] [0m[0m	hello[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /Users/jadetafili/Documents/03_MastereIABD/01_PremiereAnnée/01_Semestre1/02_Scala/Projets/plantes-spark/target/scala-2.12/classes/hello[0m
+[0m[[0m[0mdebug[0m] [0m[0m	hello/Hello$.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /Users/jadetafili/Documents/03_MastereIABD/01_PremiereAnnée/01_Semestre1/02_Scala/Projets/plantes-spark/target/scala-2.12/classes/hello/Hello$.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	hello/Hello.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /Users/jadetafili/Documents/03_MastereIABD/01_PremiereAnnée/01_Semestre1/02_Scala/Projets/plantes-spark/target/scala-2.12/classes/hello/Hello.class[0m
+[0m[[0m[0mdebug[0m] [0m[0mDone packaging.[0m
