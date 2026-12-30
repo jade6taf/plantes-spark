@@ -1,0 +1,9 @@
+target/
+project/target/
+common/target/
+data/
+models/
+.DS_Store
+.bsp/
+.metals/
+.vscode/
